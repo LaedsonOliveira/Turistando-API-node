@@ -1,0 +1,107 @@
+[
+    {
+        "id": "1",
+        "name": "Marco Zero",
+        "category": "Historic",
+        "city": "Recife",
+        "description": "Historic square located in the city center, considered the starting point of Recife."
+    },
+    {
+        "id": "2",
+        "name": "Boa Viagem Beach",
+        "category": "Beach",
+        "city": "Recife",
+        "description": "Urban beach known for its natural pools and promenade."
+    },
+    {
+        "id": "3",
+        "name": "Instituto Ricardo Brennand",
+        "category": "Museum",
+        "city": "Recife",
+        "description": "Cultural complex with a museum, art gallery and medieval-style architecture."
+    },
+    {
+        "id": "4",
+        "name": "Historic Center",
+        "category": "Historic",
+        "city": "Olinda",
+        "description": "UNESCO World Heritage site with colorful houses and hills."
+    },
+    {
+        "id": "5",
+        "name": "Alto da Sé",
+        "category": "Viewpoint",
+        "city": "Olinda",
+        "description": "Famous viewpoint with panoramic views of Olinda and Recife."
+    },
+    {
+        "id": "6",
+        "name": "Carnival of Olinda",
+        "category": "Event",
+        "city": "Olinda",
+        "description": "Traditional street carnival with giant puppets and frevo music."
+    },
+    {
+        "id": "7",
+        "name": "Pelourinho",
+        "category": "Historic",
+        "city": "Salvador",
+        "description": "Colonial neighborhood with colorful buildings and cultural heritage."
+    },
+    {
+        "id": "8",
+        "name": "Elevator Lacerda",
+        "category": "Historic",
+        "city": "Salvador",
+        "description": "Iconic elevator connecting the upper and lower city."
+    },
+    {
+        "id": "9",
+        "name": "Farol da Barra",
+        "category": "Landmark",
+        "city": "Salvador",
+        "description": "Historic lighthouse with ocean views."
+    },
+    {
+        "id": "10",
+        "name": "Christ the Redeemer",
+        "category": "Landmark",
+        "city": "Rio de Janeiro",
+        "description": "Iconic statue and one of the New Seven Wonders of the World."
+    },
+    {
+        "id": "11",
+        "name": "Sugarloaf Mountain",
+        "category": "Viewpoint",
+        "city": "Rio de Janeiro",
+        "description": "Mountain with cable car and panoramic city views."
+    },
+    {
+        "id": "12",
+        "name": "Copacabana Beach",
+        "category": "Beach",
+        "city": "Rio de Janeiro",
+        "description": "World-famous beach with vibrant atmosphere."
+    },
+    {
+        "id": "13",
+        "name": "Paulista Avenue",
+        "category": "Urban",
+        "city": "São Paulo",
+        "description": "Main avenue known for culture, museums and business."
+    },
+    {
+        "id": "14",
+        "name": "Ibirapuera Park",
+        "category": "Park",
+        "city": "São Paulo",
+        "description": "Large urban park with museums and green areas."
+    },
+    {
+        "id": "15",
+        "name": "Municipal Market",
+        "category": "Gastronomy",
+        "city": "São Paulo",
+        "description": "Famous market known for food and architecture."
+    }
+]

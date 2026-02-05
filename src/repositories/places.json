@@ -1,0 +1,72 @@
+[
+    {
+        "id": "1",
+        "name": "Recife",
+        "state": "Pernambuco",
+        "country": "Brazil",
+        "description": "Colonial historic city, known for its rivers, bridges, culture and carnival."
+    },
+    {
+        "id": "2",
+        "name": "Olinda",
+        "state": "Pernambuco",
+        "country": "Brazil",
+        "description": "Historic city with colorful houses, hills and strong cultural traditions."
+    },
+    {
+        "id": "3",
+        "name": "Salvador",
+        "state": "Bahia",
+        "country": "Brazil",
+        "description": "Brazil’s first capital, famous for Pelourinho, Afro-Brazilian culture and beaches."
+    },
+    {
+        "id": "4",
+        "name": "Rio de Janeiro",
+        "state": "Rio de Janeiro",
+        "country": "Brazil",
+        "description": "Tourist city known for Christ the Redeemer, beaches and natural landscapes."
+    },
+    {
+        "id": "5",
+        "name": "São Paulo",
+        "state": "São Paulo",
+        "country": "Brazil",
+        "description": "The largest city in Brazil, a cultural, gastronomic and financial hub."
+    },
+    {
+        "id": "6",
+        "name": "Fortaleza",
+        "state": "Ceará",
+        "country": "Brazil",
+        "description": "Tourist destination famous for its beaches, warm climate and nightlife."
+    },
+    {
+        "id": "7",
+        "name": "Natal",
+        "state": "Rio Grande do Norte",
+        "country": "Brazil",
+        "description": "Known for its dunes, beaches and buggy tours."
+    },
+    {
+        "id": "8",
+        "name": "Gramado",
+        "state": "Rio Grande do Sul",
+        "country": "Brazil",
+        "description": "Tourist city with European influence, famous for Natal Luz and cuisine."
+    },
+    {
+        "id": "9",
+        "name": "Foz do Iguaçu",
+        "state": "Paraná",
+        "country": "Brazil",
+        "description": "International destination known for the Iguaçu Falls and Itaipu Dam."
+    },
+    {
+        "id": "10",
+        "name": "Maceió",
+        "state": "Alagoas",
+        "country": "Brazil",
+        "description": "Coastal city famous for its crystal-clear waters and natural pools."
+    }
+]
