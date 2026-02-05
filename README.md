@@ -40,7 +40,7 @@ Before you begin, make sure you have installed:
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/project-name.git
+git https://github.com/LaedsonOliveira/Turistando-API-node.git
 
 # Enter the project folder
 cd project-name
